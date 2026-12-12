@@ -1,0 +1,19 @@
+{
+  "id": "11223344556677889900aabbccddeeff",
+  "title": "Lower Body Basics",
+  "schedule": "Friday",
+  "difficulty": "Easy",
+  "description": "A shorter lower-body session",
+  "exercises": [
+    {
+      "exerciseId": "9a1c3e5f7b2d4a6e8c0f1b3d5e7a9c2b",
+      "sets": 3,
+      "reps": 10
+    },
+    {
+      "exerciseId": "c2e3f40516273849abcdef0123456789",
+      "sets": 3,
+      "reps": 12
+    }
+  ]
+}
